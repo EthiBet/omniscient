@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omniscient</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><img src="logo-128.webp" alt=""><span>OMNISCIENT</span></a>
+  <button id="navbtn" aria-label="Menu">Menu</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#trig">Trigonometry</a><a href="#chem">Chemistry</a></nav>
+</header>
+<main id="app"></main>
+<footer>The AI tutor can make mistakes. Check important answers with your teacher.</footer>
+<div id="tutor">
+  <div id="tpanel" hidden>
+    <div class="th"><img src="logo-128.webp" alt=""><div><b>Tutor</b><small><span class="live"></span><span id="tstatus">Not loaded</span></small></div>
+      <div class="sp"><button id="tclose">Close</button></div></div>
+    <div id="tlog" aria-live="polite"></div>
+    <div id="tchips"><button id="tload">Load tutor (large first download)</button></div>
+    <form id="tform"><input type="text" id="tin" placeholder="Ask about this question" aria-label="Message" disabled><button class="p" disabled>Send</button></form>
+  </div>
+  <button id="tfab" aria-label="Open tutor"><img src="logo-128.webp" alt=""></button>
+</div>
+<script type="module" src="app.js"></script>
+<script type="module" src="tutor.js"></script>
+</body>
+</html>
